@@ -1,0 +1,174 @@
+/**
+Palette: https://scrimba.com/links/hometown-palette
+RED: #E63946
+LIGHT: #F1FAEE
+AQUA: #A8DADC
+LIGHT BLUE: #457B9D
+DARK BLUE: #1D3557
+
+
+body {
+    margin: 0;
+    text-align: center;
+}
+
+img {
+    width: 100px;
+}
+*/
+/* Importación de la fuente Poppins desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap');
+
+/* --- Variables de Color --- */
+:root {
+    --bg-color: #F5F1E9;
+    --primary-blue: #2A75A9;
+    --dark-blue: #1e4b6e;
+    --light-blue: #90C5DE;
+    --text-dark: #4A433A;
+    --white: #ffffff;
+}
+
+/* --- Estilos Generales --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* --- Hero Section (CENTRADOS TOTAL) --- */
+header {
+    background-size: cover;
+    background-position: center;
+    height: 60vh;
+    width: 100%; /* Asegura que ocupe todo el ancho */
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    /* Centra horizontalmente los hijos */
+    justify-content: center;/* Centra verticalmente el bloque */
+    text-align: center;
+    background-image: url("images/IMG_2684.jpg");
+    color: var(--white);
+}
+
+/* Ajuste para los divs que envuelven el h1 y p en tu HTML */
+header div {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+header h1 {
+    background-color: var(--primary-blue);
+    padding: 15px 40px;
+    border-radius: 12px;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 2.5rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    margin: 0 0 20px 0;    
+    width: fit-content;    /* Evita que el fondo se estire */
+}
+
+header p {
+    background-color: var(--light-blue);
+    color: #1a1a1a;
+    padding: 15px 30px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    max-width: 80%;
+    margin: 0;             
+    width: fit-content;    /* Evita que el fondo se estire */
+}
+
+/* --- Actividades --- */
+section {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 50px;
+}
+
+/* Contenedor para alinear los artículos horizontalmente */
+section:not(.guide-container) {
+    text-align: center;
+}
+
+article {
+    display: inline-block;
+    width: 30%;
+    vertical-align: top;
+    text-align: center;
+    margin: 0 1%;
+}
+
+article img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 8px solid var(--white);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+/* --- Sección Guía (Aylen) --- */
+.guide-container {
+    background-color: var(--light-blue);
+    border-radius: 30px;
+    padding: 40px;
+    display: flex; 
+    align-items: center;
+    gap: 40px;
+    box-shadow: 0 10px 0px var(--dark-blue);
+    max-width: 800px;
+    margin: 60px auto;
+}
+
+.guide-body {
+    flex: 2;
+    display: flex;
+    flex-direction: column; 
+    text-align: left;
+}
+
+.guide-body h3 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #1a1a1a;
+    margin: 0 0 10px 0;
+}
+
+.guide-body blockquote {
+    font-size: 1.3rem;
+    font-style: italic;
+    margin: 0 0 15px 0;
+    border: none;
+    padding: 0;
+    color: #222;
+}
+
+.guide-name {
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin: 0;
+    color: #1a1a1a;
+}
+
+.guide-img {
+    width: 250px;
+    height: 320px;
+    border-radius: 20px;
+    object-fit: cover;
+    flex-shrink: 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
